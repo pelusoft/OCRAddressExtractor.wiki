@@ -8,22 +8,24 @@ Response codes are used to indicate the status of the message and any error code
 JSON is returned on all our API responses, including errors, with a consistent structure for all messages.
 All API requests must be made over HTTPS. Calls made over plain HTTP will fail.
 
-Note: You must subscribe the mailinglist to use the API.
-***
+**Note: You must subscribe the mailinglist to use the API.**
 
 
 
-Using the API.
 
-ENDPOINT
+# Using the API.
+
+## ENDPOINT
 
 The UploadFile method accepts Multi-Part HTTP POST
 
 **POST** http://mailaddressextractor-dev.eu-west-1.elasticbeanstalk.com/api/AddressExtractor/UploadFile
 
-**Headers:**
+## **Headers:**
 
 `Content-Type: multipart/form-data; `
+
+## Upload a file
 
 Once you upload the documene you want to exract the Address from the API will process it and return the JSON response:
 
