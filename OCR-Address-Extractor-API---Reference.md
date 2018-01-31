@@ -10,7 +10,8 @@ All API requests must be made over HTTPS. Calls made over plain HTTP will fail.
 
 Note: You must subscribe the mailinglist to use the API.
 ***
-****
+
+
 
 Using the API.
 
