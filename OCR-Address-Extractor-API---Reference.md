@@ -84,3 +84,24 @@ Sample responde (OCR only)
     "result": " Mark Smith Flat 1 White Road London WE1 5TL"
 }
 ```
+
+Below is a JS code snippet to pass the "ocr-only" parameter using  $.ajax Form-post 
+
+``` 
+// Get form
+var form = $('#post-file')[0];
+
+// Create an FormData object
+var data = new FormData(form);
+
+// Add the extra field to the FormData
+var isOCROnly = $('#ocrOnly').prop('checked');
+
+$.ajax({
+....
+ type: "POST",
+ enctype: 'multipart/form-data',
+ url: "/api/AddressExtractor/UploadFile",
+ data: data,
+
+```
