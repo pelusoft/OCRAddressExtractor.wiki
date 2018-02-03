@@ -29,7 +29,7 @@ The UploadFile method accepts Multi-Part HTTP POST
 
 ## Upload a file
 
-The API processes the document and return the Address formatted using the Royal Mail Database ()[More info here](https://www.poweredbypaf.com/the-january-statistics-for-the-postcode-address-file-paf-including-the-half-yearly-non-geographic-codes-and-po-box-sector-reports-are-now-available/).
+The API processes the document and return the Address formatted using the [Royal Mail Address Database](https://www.poweredbypaf.com/the-january-statistics-for-the-postcode-address-file-paf-including-the-half-yearly-non-geographic-codes-and-po-box-sector-reports-are-now-available/).
 
 An example response is showed below:
 
@@ -74,8 +74,9 @@ An example response is showed below:
 ]
 ```
 
-The API accepts an extra parameter on the Query string if you want to disable the Address Validation / Formatting features.
-In this case the API will returs just the Text as it appears on the document (OCR only)
+The API accepts an extra form parameter **ocr-only** to disable the Address Validation / Formatting features (default=false)
+.
+If **ocr-only=True** the API will return just the Text as it appears on the document (OCR only)
 
 Sample responde (OCR only)
 
@@ -96,9 +97,13 @@ var form = $('#post-file')[0];
 
 var data = new FormData(form);
 
-// Add the extra field to the FormData
+// get the checkbox value (form checkbox)
 
 var isOCROnly = $('#ocrOnly').prop('checked');
+
+// add the ocr-only parameter to the form data
+
+data.append("ocr-only",  isOCROnly );
 
 $.ajax({
        type: "POST",
