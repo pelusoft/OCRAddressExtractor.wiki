@@ -88,20 +88,24 @@ Sample responde (OCR only)
 Below is a JS code snippet to pass the "ocr-only" parameter using  $.ajax Form-post 
 
 ``` 
-// Get form
+// Get Form
+
 var form = $('#post-file')[0];
 
 // Create an FormData object
+
 var data = new FormData(form);
 
 // Add the extra field to the FormData
+
 var isOCROnly = $('#ocrOnly').prop('checked');
 
 $.ajax({
-....
- type: "POST",
- enctype: 'multipart/form-data',
- url: "/api/AddressExtractor/UploadFile",
- data: data,
-
+       type: "POST",
+       enctype: 'multipart/form-data',
+       url: "/api/AddressExtractor/UploadFile",
+       data: data,
+ .................
+});
+  
 ```
