@@ -29,7 +29,7 @@ The UploadFile method accepts Multi-Part HTTP POST
 
 ## Upload a file
 
-The API processes the document and return the Address formatted using the Royal Mail data base.
+The API processes the document and return the Address formatted using the Royal Mail Database ()[More info here](https://www.poweredbypaf.com/the-january-statistics-for-the-postcode-address-file-paf-including-the-half-yearly-non-geographic-codes-and-po-box-sector-reports-are-now-available/).
 
 An example response is showed below:
 
