@@ -34,7 +34,9 @@ The API processes the document and return the Address formatted using the [Royal
 An example response is showed below:
 
 ```javascript
-[
+{
+"RawTextExtracted": "\r\nMassimiliano Peluso\r\nFlat 15a Block\r\nPeabody Estate\r\nLillie Road\r\nLondon\r\nSW6 1UH",
+"FormattedAddress": [
   {
     "postcode": "SW6 2LT",
     "postcode_inward": "2LT",
