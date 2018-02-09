@@ -10,9 +10,6 @@ JSON is returned on all our API responses, including errors, with a consistent s
 
 All API requests must be made over HTTPS. Calls made over plain HTTP will fail.
 
-**Note: You must subscribe the mailing-list to use the API.**
-
-
 
 
 # Using the API.
